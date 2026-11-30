@@ -6,6 +6,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Orbit Browser</title>
         <item>
+            <title>0.1.5</title>
+            <pubDate>Mon, 30 Nov 2026 11:30:53 +0100</pubDate>
+            <sparkle:version>0.1.5</sparkle:version>
+            <sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Orbit 0.1.5
+
+### Fixed
+
+- **Signing in with Google no longer closes Orbit.** On sites that offer to sign you in with your Google account, such as Claude's login page, Orbit could quit at once. Signing in with Google still works, through Google's own window.
+- **Agents are told what Orbit can do.** An agent such as Claude Code is no longer offered taking over your windows, which isn't built yet, and is told how Take over and Hand back work in its window. Reconnect an agent that was already connected to see the change.
+]]></description>
+            <enclosure url="https://updates.browsewithorbit.com/Orbit%20Browser%200.1.5.zip" length="167541451" type="application/octet-stream" sparkle:edSignature="Fm41hz04ojLujz9vUo4NVtROq6SUK/BJLIP2nXctF0gAIiFeRFuYltjJ2Ct+YYImOtfw6jBO9jf+t9r/0NJ3Cg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://updates.browsewithorbit.com/Orbit%20Browser0.1.5-0.1.4.delta" sparkle:deltaFrom="0.1.4" length="849286" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BHPzLIXKspTh0z8W/pZ1Vzc/ME+X7XpcrWTkWzsaQJxiqA4auXSMRhkR0EZtuINOrQYJlF5aYNf2518xsmfbAw=="/>
+                <enclosure url="https://updates.browsewithorbit.com/Orbit%20Browser0.1.5-0.1.3.delta" sparkle:deltaFrom="0.1.3" length="5843434" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kvLzwV9Unqs2JZLBFXdKZi40cRJntHf1fIQJbnhkPAfLlz9jRTvUKtrass8YZkjH0PwjFo4bQSxeY9JgmgcrCA=="/>
+                <enclosure url="https://updates.browsewithorbit.com/Orbit%20Browser0.1.5-0.1.2.delta" sparkle:deltaFrom="0.1.2" length="6146882" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9XDK2NzU3LPMWhw4JfN33IYiaORBWN9/cIUBIk6/WhQ8GqWx4PqkBB7qELn/otsWLDkHsfANyKLmZe2NfupXDQ=="/>
+                <enclosure url="https://updates.browsewithorbit.com/Orbit%20Browser0.1.5-0.1.1.delta" sparkle:deltaFrom="0.1.1" length="49931122" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="903eVPn0jVXPbaU+qBuSlG7lnaFItT6b9Ntm56GGM6k9E1wk6xPn73WMFc13CAxO0O/USpuNAA01ehSrBWMPDw=="/>
+                <enclosure url="https://updates.browsewithorbit.com/Orbit%20Browser0.1.5-0.1.0.delta" sparkle:deltaFrom="0.1.0" length="49789454" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="anCyWNnuiUHhUKXRKMJHobngtR8ef0RDCWt0rgfwlz+1PzySdEb50EJBn0rOH4EXK1YzCGJH/2ro835EFAtmAA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.1.4</title>
             <pubDate>Mon, 30 Nov 2026 01:02:05 +0100</pubDate>
             <sparkle:version>0.1.4</sparkle:version>
@@ -52,48 +75,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
                 <enclosure url="https://updates.browsewithorbit.com/Orbit%20Browser0.1.3-0.1.0.delta" sparkle:deltaFrom="0.1.0" length="49817794" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bWihSuRApWcsHIbIu2AKigXipo6Ct/+DFVMWS6abxRuowtx8g80HTtH6baamkPcGuTZx/B0inhQfX+jdi2nKCQ=="/>
             </sparkle:deltas>
         </item>
-        <item>
-            <title>0.1.2</title>
-            <pubDate>Sat, 28 Nov 2026 16:41:56 +0100</pubDate>
-            <sparkle:version>0.1.2</sparkle:version>
-            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Orbit 0.1.2
-
-### New
-
-- **Chromium 158.** Orbit moves from Chromium 156 to 158, with its security fixes.
-- **A Help menu.** Send Feedback writes a mail to us with Orbit's log attached, and Known Issues opens the list of what the beta doesn't do yet.
-- **Move to Applications.** Opened from the disk image, Orbit offers to move itself, and Check for Updates says why when it can't check.
-- **About Orbit** shows the third-party notices and Chromium's credits, and where the source code is.
-
-### Safer
-
-- A page that goes full screen is named on a card for a few seconds, so a site cannot pretend to be another.
-- A long address keeps its end, so the real site is always the part you see.
-- Downloaded files lose the characters in their names that can disguise what kind of file they are.
-- After a crash, your tabs come back asleep, so a page that crashed Orbit cannot do it again at every launch.
-- The crash report you choose to send says where Orbit crashed and what kind of error it was, never the error's message.
-
-### Fixed
-
-- Closing a tab never closes its window, and closing the last window asks first while downloads are running.
-- Signing in to a streaming site no longer bounces back and forth.
-- A tab whose site may send notifications no longer goes to sleep.
-- A pinned site changing its icon or title no longer holds up the window.
-- A link that opens Orbit is no longer lost when your windows are restored.
-- The usage counts question on first run has two equal answers.
-]]></description>
-            <enclosure url="https://updates.browsewithorbit.com/Orbit%20Browser%200.1.2.zip" length="167547407" type="application/octet-stream" sparkle:edSignature="cPGBU79+WibHDXqyZsyzhaK7t1CsUk04FeVNAAkQFWvHhL7h6hMe1/Ld4sQOvwbN4ZdbASCBygMxXcYL/2fXBw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://updates.browsewithorbit.com/Orbit%20Browser0.1.2-0.1.1.delta" sparkle:deltaFrom="0.1.1" length="49758814" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Fy598HXKfudODLDOcE88mImlSwXjrPHieqhPBDALlSzAn5fN05EwAl0RfK/in5Z0+cMhv0BfLzY8z918Tb1nCg=="/>
-                <enclosure url="https://updates.browsewithorbit.com/Orbit%20Browser0.1.2-0.1.0.delta" sparkle:deltaFrom="0.1.0" length="49791606" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mY3gbXtSWXx6P7JiSwanTwXkMLdrbWYkL/Ve/EfyHqDUtr/l4AjRgC/l7OpcpWxWwrzF6iXUmpo0dMWF4BJlCg=="/>
-            </sparkle:deltas>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: wBVv2KTSItt+3jO+Rv4LnnTFuEHUv4g2VyJmVEBmMTGyWzAd06qkGnBS5XR96gBRu1rQLX3BQiN2f3o9G0bIAA==
-length: 9097
+edSignature: 38gMi1HlEZMK1LVOFUuxbTFreYfGXOKXJdjwoZGyXzQhO0P1noT4+P0z4wJku8xKnH6x68Bp5yT679SDJMQWAA==
+length: 9311
 -->
